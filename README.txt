@@ -6,6 +6,8 @@ TKO cafe｜Digital Self Food Ordering System 作品頁（HTML 版）
 - assets/img         圖片（由「work image」資料夾縮圖輸出）
 - assets/video       影片
 
+版面為 RWD：電腦（>1024px）維持原網站排版；平板（≤1024px）與手機（≤760px）會自動改為單欄、放大重點畫面。
+
 說明：
 1. 平板內的「Interactive Prototype」影片，原網站是 YouTube 影片。本機沒有原始檔，
    所以是從螢幕錄影裁切出 iPad 畫面（約 3:05，畫面中可能看到錄影時的滑鼠游標）。
