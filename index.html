@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Self Food Ordering System｜餐廳電子自助點餐系統設計｜柯迪介</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<main id="top">
+
+<!-- ============ Hero ============ -->
+<section class="hero" data-parallax data-bg="assets/img/hero-wide.jpg">
+  <div class="title-strip">
+    <div class="strip-inner">
+      <div class="strip-title">
+        <div class="zh">餐廳電子自助點餐系統介面設計研究</div>
+        <div class="en">A Design Study of the User Interface on the Self-Service Ordering System in Restaurants</div>
+      </div>
+      <div class="strip-people">
+        <img src="assets/img/designer.png" alt="柯迪介">
+        <div>
+          <div>設 計 者 ｜柯迪介</div>
+          <div>指導教授｜梁桂嘉</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-panel">
+    <div class="hero-text">
+      <h1>Digital Self Food<br>Ordering System</h1>
+      <h2>餐廳電子自助點餐系統設計</h2>
+      <p>本研究目的是基於消費者在餐廳點餐體驗為核心，透過文獻探討及針對已導入自助點餐系統的餐廳做案例分析，研究現行相關設備介面設計的使用者操作，分析歸納出良好體驗點餐系統的關鍵。<br>
+      設計創作上以iPad為點餐平板，分別創作平板點餐架(硬體介面)，及電子菜單互動畫面(軟體介面)，作為設計產出。平板點餐架以實體尺寸打造，可與iPad點餐平板結合。電子菜單則以具有互動效果之介面prototype形式呈現。整體創作再以模擬餐桌方式展出，以期達到接近真實效果。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Two designs ============ -->
+<section class="two-designs">
+  <div class="kicker">創作包含兩項設計</div>
+  <div class="two-row">
+    <div class="td">
+      <h3>Hardware Design</h3>
+      <p>電子點餐系統展示架設計</p>
+    </div>
+    <svg class="cross" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 3L37 37M37 3L3 37" stroke="#555" stroke-width="1.6"/></svg>
+    <div class="td">
+      <h3>Interface Design</h3>
+      <p>點餐系統之電子菜單介面設計</p>
+    </div>
+  </div>
+</section>
+<div class="orange-band"></div>
+
+<!-- ============ Interface Design banner ============ -->
+<section class="banner interface-banner" data-parallax data-bg="assets/img/ui-collage.jpg">
+  <div class="banner-text">
+    <h2>Interface Design</h2>
+    <p>點餐系統之電子菜單介面設計</p>
+  </div>
+</section>
+
+<!-- ============ Interactive prototype on placemat ============ -->
+<section class="placemat">
+  <div class="placemat-stage">
+    <img class="placemat-bg" src="assets/img/placemat.jpg" alt="">
+    <div class="ipad-screen">
+      <!-- 原網站此處為 YouTube 影片「Digital Menu User Interface」。此為從錄影擷取的本機版本。
+           若要改回 YouTube，將下方 <video> 換成：
+           <iframe src="https://www.youtube.com/embed/影片ID" allow="autoplay; fullscreen" allowfullscreen></iframe> -->
+      <video src="assets/video/interactive-prototype.mp4" controls muted loop playsinline preload="metadata" data-autoplay></video>
+    </div>
+    <div class="placemat-caption">Interactive Prototype&nbsp;&nbsp;&nbsp;電子菜單操作展示</div>
+  </div>
+</section>
+
+<!-- ============ Interface Design Key Points ============ -->
+<section class="keypoints">
+  <h2 class="sec-title">Interface Design Key Points</h2>
+  <div class="kp-row">
+    <div class="kp kp-light kp-swirl">
+      <h4>如傳統菜單線性瀏覽</h4>
+      <p>菜單中餐點品項的安排仿照傳統菜單，採線性瀏覽方式。使用者可透過左右滑動方式自頭至尾全部看完。同時也可以直接點擊某個餐點分類，直接跳頁。<br>
+      餐點順序安排亦依循傳統菜單，從前菜、主菜、甜點飲料的順序安排，使用者可依欲找餐點之分類快速找到。</p>
+    </div>
+    <div class="kp kp-red">
+      <h4>提供搜尋餐點彈性</h4>
+      <p>有別於市面上點餐系統的形式，本設計提供三種方式找尋餐點，1.直接線性瀏覽菜單找尋：讓一般淺客單純左右滑動慢慢瀏覽所有餐點，再做挑選。<br>
+      2.透過輸入關鍵字搜尋：當客人有特別想吃的大類時(例如"蘑菇"時)可透過此法收斂挑選品項。<br>
+      3.透過輸入某餐點的品項代號(如B12是茄汁雞肉義大利麵)：當常來客人明確知道想點之菜餚時，則可輸入代碼快速點選。</p>
+    </div>
+    <div class="kp kp-blue">
+      <h4>讓使用者有掌控權</h4>
+      <p>依據本研究發現，客人點餐時往往先專注在思考想點什麼餐點，容易忽略已點過哪些。因此設計上提供購物車的暫存概念，提供客人一邊看菜單一邊審視購物車中餐點的操作方式，讓客人以此方式反覆斟酌欲點餐點及以點餐點。直到客人滿意購物車中的品項後，再一次下單給系統。<br>
+      下單後的餐點隨時可以看到備菜狀況，若還沒烹煮前，客人隨時可以更改取消該品項，已達到試用者的最大控制權。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TKO cafe ============ -->
+<section class="tko">
+  <div class="tko-box" role="img" aria-label="TKO cafe 店面" style="background-image:url('assets/img/storefront.jpg')">
+    <h3>西式輕食咖啡廳</h3>
+    <p>為求作品的可信度與真實性，設計創作前先虛構一西式輕食餐廳 “tko cafe” 並設計該餐廳的logo及菜單菜色。再以其為基礎，打造一組西式簡餐料理使用之電子自助點餐系統。</p>
+  </div>
+</section>
+
+<!-- ============ Color plan / Sitemap ============ -->
+<section class="plans">
+  <div class="plan-grid" data-gallery="plans">
+    <a class="plan-tile" href="assets/img/color-plan.jpg" data-title="Digital Menu UI&lt;br&gt;Color Plan">
+      <img src="assets/img/color-plan.jpg" alt="Digital Menu UI Color Plan">
+      <span class="tile-overlay"><span>Digital Menu UI Color Plan</span></span>
+    </a>
+    <a class="plan-tile" href="assets/img/sitemap.png" data-title="Digital Menu&lt;br&gt;Sitemap">
+      <img src="assets/img/sitemap.png" alt="Digital Menu Sitemap">
+      <span class="tile-overlay"><span>Digital Menu Sitemap</span></span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ Interactive Prototype Setting ============ -->
+<section class="banner proto-banner" data-parallax data-bg="assets/img/prototype-setting.jpg">
+  <h2>Interactive Prototype Setting</h2>
+</section>
+
+<!-- ============ UI Mockups ============ -->
+<section class="mockups">
+  <h2>User Interface Mockups</h2>
+  <div class="mock-grid" data-gallery="mockups">
+    <a href="assets/img/mockups/m05.jpg" data-title="菜單主頁 (已有訂單送出)"><img src="assets/img/mockups/m05.jpg" alt=""><span class="tile-overlay"><span>菜單主頁 (已有訂單送出)</span></span></a>
+    <a href="assets/img/mockups/m02.jpg" data-title="餐點明細 Lightbox"><img src="assets/img/mockups/m02.jpg" alt=""><span class="tile-overlay"><span>餐點明細 Lightbox</span></span></a>
+    <a href="assets/img/mockups/m03.jpg" data-title="點餐系統迎賓畫面"><img src="assets/img/mockups/m03.jpg" alt=""><span class="tile-overlay"><span>點餐系統迎賓畫面</span></span></a>
+    <a href="assets/img/mockups/m04.jpg" data-title="已定餐點狀態頁"><img src="assets/img/mockups/m04.jpg" alt=""><span class="tile-overlay"><span>已定餐點狀態頁</span></span></a>
+    <a href="assets/img/mockups/m01.jpg" data-title="菜單主頁 (還未有訂單送出)"><img src="assets/img/mockups/m01.jpg" alt=""><span class="tile-overlay"><span>菜單主頁 (還未有訂單送出)</span></span></a>
+    <a href="assets/img/mockups/m06.jpg" data-title="刪除已訂餐點 Lightbox"><img src="assets/img/mockups/m06.jpg" alt=""><span class="tile-overlay"><span>刪除已訂餐點 Lightbox</span></span></a>
+    <a href="assets/img/mockups/m07.jpg" data-title="帳單明細"><img src="assets/img/mockups/m07.jpg" alt=""><span class="tile-overlay"><span>帳單明細</span></span></a>
+    <a href="assets/img/mockups/m08.jpg" data-title="菜單餐點搜尋文字輸入框"><img src="assets/img/mockups/m08.jpg" alt=""><span class="tile-overlay"><span>菜單餐點搜尋文字輸入框</span></span></a>
+    <a href="assets/img/mockups/m09.jpg" data-title="菜單主頁 (已有餐點置入購物車)"><img src="assets/img/mockups/m09.jpg" alt=""><span class="tile-overlay"><span>菜單主頁 (已有餐點置入購物車)</span></span></a>
+    <a href="assets/img/mockups/m10.jpg" data-title="餐點明細 Lightbox (披薩)"><img src="assets/img/mockups/m10.jpg" alt=""><span class="tile-overlay"><span>餐點明細 Lightbox (披薩)</span></span></a>
+    <a href="assets/img/mockups/m11.jpg" data-title="餐點訂單已送出提醒 Lightbox"><img src="assets/img/mockups/m11.jpg" alt=""><span class="tile-overlay"><span>餐點訂單已送出提醒 Lightbox</span></span></a>
+    <a href="assets/img/mockups/m12.jpg" data-title="呼叫服務生選項"><img src="assets/img/mockups/m12.jpg" alt=""><span class="tile-overlay"><span>呼叫服務生選項</span></span></a>
+  </div>
+</section>
+<div class="orange-band"></div>
+
+<!-- ============ Hardware Design banner ============ -->
+<section class="banner hardware-banner" data-parallax data-bg="assets/img/hardware-hero.jpg">
+  <div class="hw-note">iPad 為點餐系統載體</div>
+  <div class="hw-title">
+    <h2>Hardware Design</h2>
+    <p>硬體設計</p>
+  </div>
+</section>
+
+<!-- ============ Stand rotate video ============ -->
+<section class="rotate">
+  <div class="rotate-video">
+    <!-- 原網站此處為 YouTube 影片「iPad Stand Rotate」，此處改用素材資料夾中的本機影片 -->
+    <video src="assets/video/ipad-stand-rotate.mp4" controls muted loop playsinline preload="metadata" data-autoplay></video>
+  </div>
+  <div class="rotate-caption">實體模型展示</div>
+</section>
+
+<!-- ============ Hardware Design Key Points ============ -->
+<section class="keypoints">
+  <h2 class="sec-title">Hardware Design Key Points</h2>
+  <div class="kp-row">
+    <div class="kp kp-light kp-arch">
+      <h4>展示與操作具彈性</h4>
+      <p>從案例研究中發現，鄰近點餐系統的人可以直接點擊，但系統較遠離的人就難以閱讀點餐畫面內容，須由鄰近點餐系統的人代為操作，影響點餐體驗。故本硬體設期望滿足每個人點餐的控制。</p>
+    </div>
+    <div class="kp kp-red">
+      <h4>握持與搬移穩固</h4>
+      <p>點餐平板之硬體設計重視造型與機能的整合。在許多細節上整合許多止滑細節與方便抓握的曲面，滿足此平板不論從展示架上拿取，或手持點餐等不同握持姿勢皆能穩固順手。<br>
+      傾斜的面板設計，不只提供良好閱讀與點擊角度，亦可減少其底面積，降低點餐平板沾到桌上油漬髒污的機率。</p>
+    </div>
+    <div class="kp kp-blue">
+      <h4>擺放位置友善</h4>
+      <p>本創作將桌邊點餐系統定位為餐桌上常態配置之物件，因此應顧及在餐桌有限空間利用，本設計以離桌面7cm可旋轉之展示架型態呈現，一方便極小化在桌上佔用之面積，一方面避免展示架旋轉而掃到桌上之刀叉餐具。<br>
+      此展示架亦可作為餐廳POP(point of Purchase)展示用，以提高消費意願。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Versatile handling ============ -->
+<section class="handling">
+  <h2 class="sec-title">Versatile handling</h2>
+  <div class="handling-row">
+    <img src="assets/img/handling-4a.jpg" alt="四人用餐，展示架位於桌角">
+    <img src="assets/img/handling-4b.jpg" alt="四人用餐，平板可拿起至桌上">
+    <img src="assets/img/handling-2.jpg" alt="兩人用餐">
+  </div>
+
+  <div class="feature-grid">
+    <div class="fg-text">
+      <h4>展示架可旋轉</h4>
+      <p>提供鄰近點餐系統兩側的使用者最佳閱讀與點擊角度。</p>
+    </div>
+    <div class="fg-media"><video src="assets/video/stand-swivel.mp4" muted loop playsinline preload="metadata" data-autoplay data-hovercontrols></video></div>
+    <div class="fg-media"><video src="assets/video/side-grab.mp4" muted loop playsinline preload="metadata" data-autoplay data-hovercontrols></video></div>
+    <div class="fg-text">
+      <h4>移動式點餐系統</h4>
+      <p>點餐平板可以方便的自展示架上拿起，放置於桌上操作，點餐平板具有止滑與方便握持的細節，讓使用者在不同情境下操作皆方便順手。</p>
+    </div>
+  </div>
+  <div class="photo-pair">
+    <img src="assets/img/finger-grab.jpg" alt="手指自桌面拿起平板">
+    <img src="assets/img/table-edge.jpg" alt="於桌邊操作平板">
+  </div>
+</section>
+
+<!-- ============ Easy Gripping ============ -->
+<section class="gripping">
+  <h2>Easy Gripping</h2>
+  <p class="grip-text">點餐平板之硬體設計重視造型與機能的整合。在許多細節上整合許多止滑細節與方便抓握的曲面，滿足此平板不論從展示架上拿取，或手持點餐等不同握持姿勢皆能穩固順手。傾斜的面板設計，不只提供良好閱讀與點擊角度，亦可減少其底面積，降低點餐平板沾到桌上油漬髒污的機率。</p>
+  <div class="grip-grid">
+    <img src="assets/img/grip-1.jpg" alt="">
+    <img src="assets/img/grip-2.jpg" alt="">
+    <img src="assets/img/grip-3.jpg" alt="">
+    <img src="assets/img/grip-4.jpg" alt="">
+    <img src="assets/img/grip-5.jpg" alt="">
+    <img src="assets/img/grip-6.jpg" alt="">
+  </div>
+</section>
+
+<!-- ============ Closing banner ============ -->
+<section class="banner closing-banner" data-parallax data-bg="assets/img/hero-wide.jpg">
+  <div class="closing-text">
+    <img src="assets/img/tko-logo-white.png" alt="TKO cafe">
+    <p>餐廳電子自助點餐系統設計</p>
+  </div>
+</section>
+<div class="page-end"></div>
+
+</main>
+
+<!-- ============ Lightbox (Wix expand mode) ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-expand" aria-label="全螢幕" title="全螢幕">
+    <svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" fill="none" stroke="#333" stroke-width="1.3"/></svg>
+  </button>
+  <button class="lb-close" aria-label="關閉">
+    <svg viewBox="0 0 24 24"><path d="M3 3l18 18M21 3L3 21" stroke="#333" stroke-width="1.3"/></svg>
+  </button>
+  <button class="lb-prev" aria-label="上一張"><svg viewBox="0 0 14 26"><path d="M13 1L1 13l12 12" fill="none" stroke="#333" stroke-width="1.4"/></svg></button>
+  <div class="lb-media"><img alt=""></div>
+  <button class="lb-next" aria-label="下一張"><svg viewBox="0 0 14 26"><path d="M1 1l12 12L1 25" fill="none" stroke="#333" stroke-width="1.4"/></svg></button>
+  <div class="lb-title"></div>
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
